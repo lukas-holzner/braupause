@@ -34,7 +34,7 @@
   "brew:status": "packaged",
   "brew:statusLabel": "Abgefüllt",
   "dateCreated": "2026-10-16T20:00:00+02:00",
-  "dateModified": "2026-12-23T23:59:00+01:00",
+  "dateModified": "2026-12-24T00:10:00+01:00",
   "image": [
     {
       "@type": "ImageObject",
@@ -64,7 +64,7 @@
     },
     "abv": {
       "@type": "QuantitativeValue",
-      "value": 11.8,
+      "value": 12.5,
       "unitText": "% vol"
     }
   },
