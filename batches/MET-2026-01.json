@@ -34,7 +34,7 @@
   "brew:status": "packaged",
   "brew:statusLabel": "Abgefüllt",
   "dateCreated": "2026-10-16T20:00:00+02:00",
-  "dateModified": "2026-12-23T23:55:00+01:00",
+  "dateModified": "2026-12-23T23:59:00+01:00",
   "image": [
     {
       "@type": "ImageObject",
@@ -162,7 +162,7 @@
         "value": 5.0,
         "unitText": "kg"
       },
-      "description": "Zu Beginn ungelöst am Boden abgesetzt, schrittweise durchgeschwenkt"
+      "description": "Aus Niederhelden. Zu Beginn ungelöst am Boden abgesetzt, schrittweise durchgeschwenkt"
     },
     {
       "@type": "HowToSupply",
@@ -214,7 +214,7 @@
         "value": 0.15,
         "unitText": "kg"
       },
-      "description": "Anhebung von 9,0 auf 10,0 °Bx"
+      "description": "Aus Niederhelden. Anhebung von 9,0 auf 10,0 °Bx"
     }
   ],
   "recipeInstructions": [
