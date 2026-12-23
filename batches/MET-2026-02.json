@@ -29,7 +29,7 @@
   "brew:status": "packaged",
   "brew:statusLabel": "Abgefüllt",
   "dateCreated": "2026-11-16T22:10:00+01:00",
-  "dateModified": "2026-12-23T23:55:00+01:00",
+  "dateModified": "2026-12-23T23:58:00+01:00",
   "image": [
     {
       "@type": "ImageObject",
@@ -55,6 +55,24 @@
       "@type": "QuantitativeValue",
       "value": 25.0,
       "unitText": "°Bx"
+    },
+    "currentGravity": {
+      "@type": "QuantitativeValue",
+      "value": 12.5,
+      "unitText": "°Bx",
+      "description": "Refraktometerwert, nicht alkoholkorrigiert (ca. 8,3 °P real)"
+    },
+    "finalGravity": {
+      "@type": "QuantitativeValue",
+      "value": 1.018,
+      "unitText": "SG",
+      "description": "Aus Refraktometerwert berechnet"
+    },
+    "abv": {
+      "@type": "QuantitativeValue",
+      "value": 11.9,
+      "unitText": "% vol",
+      "description": "Aus Refraktometerwerten berechnet"
     }
   },
   "brew:volumes": {
@@ -135,6 +153,30 @@
         "value": 28.0,
         "unitText": "g"
       }
+    },
+    {
+      "@type": "HowToSupply",
+      "brew:category": "stabilizer",
+      "brew:stage": "stabilization",
+      "name": "Kaliumsorbat",
+      "requiredQuantity": {
+        "@type": "QuantitativeValue",
+        "value": 3.5,
+        "unitText": "g"
+      },
+      "description": "Hefestopp / Gärungshemmung"
+    },
+    {
+      "@type": "HowToSupply",
+      "brew:category": "stabilizer",
+      "brew:stage": "stabilization",
+      "name": "Campden-Tabletten (Natriummetabisulfit)",
+      "requiredQuantity": {
+        "@type": "QuantitativeValue",
+        "value": 4,
+        "unitText": "pcs"
+      },
+      "description": "Oxidationsschutz & Keimreduktion"
     }
   ],
   "recipeInstructions": [
@@ -198,18 +240,73 @@
       "position": 3,
       "brew:phase": "stabilization_and_sweetening",
       "name": "Stabilisierung",
-      "datePublished": "2026-12-01T12:00:00+01:00",
-      "description": "Anfang Dezember stabilisiert; genauer Tag und Mengen wurden nicht notiert.",
+      "datePublished": "2026-11-27T12:00:00+01:00",
       "itemListElement": [
         {
           "@type": "HowToDirection",
           "text": "Kaliumsorbat und Campden-Tabletten zur Stabilisierung zugegeben."
+        }
+      ],
+      "brew:additions": [
+        {
+          "name": "Kaliumsorbat",
+          "quantity": {
+            "@type": "QuantitativeValue",
+            "value": 3.5,
+            "unitText": "g"
+          }
+        },
+        {
+          "name": "Campden-Tabletten (Natriummetabisulfit)",
+          "quantity": {
+            "@type": "QuantitativeValue",
+            "value": 4,
+            "unitText": "pcs"
+          }
         }
       ]
     },
     {
       "@type": "HowToStep",
       "position": 4,
+      "brew:phase": "measurement",
+      "name": "Endmessung vor der Abfüllung",
+      "datePublished": "2026-12-23T23:30:00+01:00",
+      "description": "Dichte, Restextrakt und Alkohol aus 25,0 °Bx Stammwürze und 12,5 °Bx Refraktometerwert berechnet (Alkoholfehler-Korrektur nach Terrill, Alkohol nach Balling). Je nach Korrekturformel ergeben sich etwa 11,3 bis 12,2 % vol.",
+      "brew:measurements": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "refractometer_brix",
+          "name": "Refraktometer",
+          "value": 12.5,
+          "unitText": "°Bx"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "specific_gravity",
+          "name": "Dichte (berechnet)",
+          "value": 1.018,
+          "unitText": "SG"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "real_extract",
+          "name": "Tatsächlicher Restextrakt (berechnet)",
+          "value": 8.3,
+          "unitText": "°P"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "abv",
+          "name": "Alkoholgehalt (berechnet)",
+          "value": 11.9,
+          "unitText": "% vol"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
       "brew:phase": "packaging",
       "name": "Abfüllung in Flaschen",
       "datePublished": "2026-12-23T23:40:00+01:00",
