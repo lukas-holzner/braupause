@@ -26,10 +26,10 @@
       "name": "FabLab München e.V."
     }
   },
-  "brew:status": "stabilization",
-  "brew:statusLabel": "Stabilisiert",
+  "brew:status": "packaged",
+  "brew:statusLabel": "Abgefüllt",
   "dateCreated": "2026-11-16T22:10:00+01:00",
-  "dateModified": "2026-12-23T23:33:00+01:00",
+  "dateModified": "2026-12-23T23:55:00+01:00",
   "image": [
     {
       "@type": "ImageObject",
@@ -206,6 +206,14 @@
           "text": "Kaliumsorbat und Campden-Tabletten zur Stabilisierung zugegeben."
         }
       ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "brew:phase": "packaging",
+      "name": "Abfüllung in Flaschen",
+      "datePublished": "2026-12-23T23:40:00+01:00",
+      "description": "Abfüllmenge und Uhrzeit nicht notiert."
     }
   ],
   "description": "Weil das mit dem Apfel so gut funktioniert hat, füge ich dieses mal Johannisbeersaft statt Apfelsaft hinzu. Das sollte auch für eine schöne Farbe sorgen."

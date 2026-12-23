@@ -31,10 +31,10 @@
       "name": "FabLab München e.V."
     }
   },
-  "brew:status": "conditioning",
-  "brew:statusLabel": "In Reifung",
+  "brew:status": "packaged",
+  "brew:statusLabel": "Abgefüllt",
   "dateCreated": "2026-10-16T20:00:00+02:00",
-  "dateModified": "2026-11-17T15:42:00+01:00",
+  "dateModified": "2026-12-23T23:55:00+01:00",
   "image": [
     {
       "@type": "ImageObject",
@@ -399,6 +399,14 @@
           "unitText": "°Bx"
         }
       ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "brew:phase": "packaging",
+      "name": "Abfüllung in Flaschen",
+      "datePublished": "2026-12-23T23:30:00+01:00",
+      "description": "Abfüllmenge und Uhrzeit nicht notiert."
     }
   ]
 }
