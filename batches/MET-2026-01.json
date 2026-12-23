@@ -34,7 +34,7 @@
   "brew:status": "packaged",
   "brew:statusLabel": "Abgefüllt",
   "dateCreated": "2026-10-16T20:00:00+02:00",
-  "dateModified": "2026-12-24T00:10:00+01:00",
+  "dateModified": "2026-12-24T00:20:00+01:00",
   "image": [
     {
       "@type": "ImageObject",
@@ -64,8 +64,9 @@
     },
     "abv": {
       "@type": "QuantitativeValue",
-      "value": 12.5,
-      "unitText": "% vol"
+      "value": 12.2,
+      "unitText": "% vol",
+      "description": "Berechnet aus 22,6 °P Stammwürze und 9,0 °Bx Refraktometerwert (Alkoholfehler-Korrektur nach Terrill, Alkohol nach Balling)"
     }
   },
   "brew:volumes": {
