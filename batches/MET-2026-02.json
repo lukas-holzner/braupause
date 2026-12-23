@@ -26,10 +26,10 @@
       "name": "FabLab München e.V."
     }
   },
-  "brew:status": "primary_fermentation",
-  "brew:statusLabel": "Hauptgärung",
+  "brew:status": "stabilization",
+  "brew:statusLabel": "Stabilisiert",
   "dateCreated": "2026-11-16T22:10:00+01:00",
-  "dateModified": "2026-11-24T19:21:00+01:00",
+  "dateModified": "2026-12-23T23:33:00+01:00",
   "image": [
     {
       "@type": "ImageObject",
@@ -192,6 +192,20 @@
         }
       ],
       "description": "Geschmacklich noch sehr süß"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "brew:phase": "stabilization_and_sweetening",
+      "name": "Stabilisierung",
+      "datePublished": "2026-12-01T12:00:00+01:00",
+      "description": "Anfang Dezember stabilisiert; genauer Tag und Mengen wurden nicht notiert.",
+      "itemListElement": [
+        {
+          "@type": "HowToDirection",
+          "text": "Kaliumsorbat und Campden-Tabletten zur Stabilisierung zugegeben."
+        }
+      ]
     }
   ],
   "description": "Weil das mit dem Apfel so gut funktioniert hat, füge ich dieses mal Johannisbeersaft statt Apfelsaft hinzu. Das sollte auch für eine schöne Farbe sorgen."
